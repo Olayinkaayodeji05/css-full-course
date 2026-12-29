@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Box Model Demo</title>
+    <style>
+      .injected-text {
+        margin-bottom: -25px;
+        text-align: center;
+      }
+
+      .box {
+        border-style: solid;
+        border-width: 5px;
+        border-color: black;
+        text-align: center;
+        background: #fff;
+      }
+
+      .yellow-box {
+        background-color: yellow;
+        padding: 20px 40px 20px 40px;
+      }
+
+      .red-box {
+        background-color: red;
+        margin: 20px 40px 20px 40px;
+        padding: 1.5em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1 class="injected-text">CSS Box Model — padding, margin, border</h1>
+
+      <section style="max-width: 900px; margin: 0 auto; padding: 1rem">
+        <h2>Base box (.box)</h2>
+        <p>
+          Base box shows the border. Edit border-width, border-color, or
+          border-style in CSS.
+        </p>
+        <div class="box" style="padding: 12px; margin: 12px">
+          .box — border-width:5px; padding:12px; margin:12px
+        </div>
+
+        <h2>Padding example (.yellow-box)</h2>
+        <p>This box uses large padding (space inside the border).</p>
+        <div class="box yellow-box">
+          .yellow-box — padding: 20px 40px 20px 40px
+        </div>
+
+        <h2>Margin example (.red-box)</h2>
+        <p>
+          This box uses margins (space outside the border) and extra padding.
+        </p>
+        <div class="box red-box">
+          .red-box — margin: 20px 40px; padding: 1.5em
+        </div>
+
+        <h2>Quick tips</h2>
+        <ul>
+          <li>Padding increases space inside the border.</li>
+          <li>Margin creates space outside the border between elements.</li>
+          <li>
+            Border sits between padding and margin; change
+            border-width/color/style to see effects.
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
